@@ -1,0 +1,4048 @@
+{
+  "pages": [
+    {
+      "data": [
+        {
+          "id": "27311186",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 250,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-11-30T23:59:59.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-12-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 250,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "162956",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/162956"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": null
+            },
+            "refund_request": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "26986007",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 500,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-11-30T23:59:59.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-12-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 500,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": null
+            },
+            "refund_request": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "26558762",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-11-17T16:05:06.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-12-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "7268021",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/7268021"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "26384014",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-11-10T17:11:01.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-12-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "7211578",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/7211578"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "26234747",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-11-03T17:04:37.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-12-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "7157789",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/7157789"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "25467020",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 250,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-10-31T23:59:59.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-11-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 250,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "162956",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/162956"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": null
+            },
+            "refund_request": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "25132369",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 350,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-10-31T23:59:59.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-11-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 350,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": null
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "24702815",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-10-20T16:02:18.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-11-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "7045756",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/7045756"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "24561015",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-10-13T16:30:16.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-11-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6993694",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6993694"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "24427918",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-10-07T00:00:47.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-11-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6943850",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6943850"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "23674037",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 250,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-09-30T23:59:59.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-10-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 250,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "162956",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/162956"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": null
+            },
+            "refund_request": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "23335763",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 350,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-09-30T23:59:59.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-10-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 350,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": null
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "22896869",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-09-15T15:56:24.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-10-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6773903",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6773903"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "22751978",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-09-08T15:44:45.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-10-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6717134",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6717134"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "22664215",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-09-02T23:19:13.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-10-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6675300",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6675300"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "22046333",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 250,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-09-01T06:59:59.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-09-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 250,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "162956",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/162956"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": null
+            },
+            "refund_request": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "21709445",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 350,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-09-01T06:59:59.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-09-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 350,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": null
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "21416445",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-08-23T21:24:22.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-09-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6598594",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6598594"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "21160625",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-08-11T16:50:45.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-09-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6518131",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6518131"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "21080632",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-08-07T16:20:10.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-09-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6472591",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6472591"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "20130144",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 350,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-07-31T23:59:00.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-08-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 350,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6318479",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6318479"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "19426839",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-07-21T15:56:47.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-08-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6122639",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6122639"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "19314515",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-07-15T19:55:33.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-08-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6089104",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6089104"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "19126954",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-07-07T15:51:41.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-08-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "6041001",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/6041001"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "18128121",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 350,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-06-30T23:59:00.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-07-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 350,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "5871710",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/5871710"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "id": "162956",
+          "type": "campaign",
+          "attributes": {
+            "avatar_photo_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/162956/e5b64b1f1ead4e709cecb77212574375/eyJ3Ijo2MjB9/4.jpeg?token-hash=CpQthDiUWN7ZoONjMaLGT879Awz1S6brs5XeSLMsDpk%3D",
+            "cover_photo_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/162956/e88bfc7315e44e20bdd5b93c4b85f0d0/eyJ3IjoxOTIwLCJ3ZSI6MX0%3D/6.jpg?token-hash=r2aEzojwFI7YAKzVG_NxwT2dBb7XvjPqKySFh-m2JhY%3D&token-time=1767484800",
+            "currency": "USD",
+            "is_monthly": true,
+            "is_non_profit": false,
+            "is_nsfw": false,
+            "name": "Kati Morton",
+            "pay_per_name": "month",
+            "pledge_url": "https://www.patreon.com/checkout/katimorton",
+            "url": "https://www.patreon.com/katimorton"
+          }
+        },
+        {
+          "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+          "type": "card",
+          "attributes": {
+            "number": null,
+            "expiration_date": "2019-06-30T00:00:00.000+00:00",
+            "card_type": "Card",
+            "merchant_name": "MasterCard",
+            "needs_sfw_auth": null,
+            "needs_nsfw_auth": null
+          }
+        },
+        {
+          "id": "72533",
+          "type": "campaign",
+          "attributes": {
+            "avatar_photo_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/72533/53b6120e84794af89b76448cb007a6ae/eyJ3Ijo2MjB9/3.jpg?token-hash=rk-mBlWF_qlCewDBEVPNGOLt608I7hvQB6gzP0HVBLY%3D",
+            "cover_photo_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/72533/5f26accbde4f4011950b5284c59392c0/eyJ3IjoxOTIwLCJ3ZSI6MX0%3D/15.png?token-hash=IBnGJXWRQeR3DGhytM5OHct0MRZbpiHgOxiEccvxWl0%3D&token-time=1767484800",
+            "currency": "USD",
+            "is_monthly": true,
+            "is_non_profit": false,
+            "is_nsfw": false,
+            "name": "Daily Tech News Show",
+            "pay_per_name": "month",
+            "pledge_url": "https://www.patreon.com/checkout/dtns",
+            "url": "https://www.patreon.com/dtns"
+          }
+        },
+        {
+          "id": "130448",
+          "type": "campaign",
+          "attributes": {
+            "avatar_photo_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/130448/f6fc2571547049149217ba0bd239bf7b/eyJ3Ijo2MjB9/1.png?token-hash=MTJQDGvIo-WFRJvx7c_e43kQhupDd-3xQsP4bZwaTvo%3D",
+            "cover_photo_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/130448/abf14e208a2f4a5291a567ef8330526b/eyJ3IjoxOTIwLCJ3ZSI6MX0%3D/1.png?token-hash=YfWdlHUbin_EmJYQOcyRnmhNVdkBORleJB2BWSEG1Bg%3D&token-time=1767484800",
+            "currency": "USD",
+            "is_monthly": false,
+            "is_non_profit": false,
+            "is_nsfw": false,
+            "name": "Shannon Morse and Patrick Norton",
+            "pay_per_name": "episode",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing",
+            "url": "https://www.patreon.com/TekThing"
+          }
+        },
+        {
+          "id": "7268021",
+          "type": "post",
+          "attributes": {
+            "title": "NES Classic Edition Review, WDLabs PiDrive 375GB Raspberry Pi, Cheap 4K GPU, Is Your 2FA On? ",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7268021/5408ec1dc0bd4a70bfa77654e3db7b09/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=dafPZutZ62mrlhKH1KJESv732qoWbIINCG-h3N_5Nds%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7268021/5408ec1dc0bd4a70bfa77654e3db7b09/eyJ3Ijo2MjB9/1.jpg?token-hash=HZXZm-UsFnS8ZT7ogJoDrYs8KjWBRof6fpqc6_Y5igc%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7268021/5408ec1dc0bd4a70bfa77654e3db7b09/eyJ3Ijo2MjB9/1.jpg?token-hash=HZXZm-UsFnS8ZT7ogJoDrYs8KjWBRof6fpqc6_Y5igc%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7268021/5408ec1dc0bd4a70bfa77654e3db7b09/eyJ3IjozNjB9/1.jpg?token-hash=1uHsrgybyFSyMox3_p6E3wXUroaZfSk76carT2xwV38%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7268021/5408ec1dc0bd4a70bfa77654e3db7b09/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=7TnvNx4Z-jBqkv7akCMm-0zj0c4pQATPTFAH2QF1GRg%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7268021/5408ec1dc0bd4a70bfa77654e3db7b09/eyJ3IjozNjB9/1.jpg?token-hash=1uHsrgybyFSyMox3_p6E3wXUroaZfSk76carT2xwV38%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7268021/5408ec1dc0bd4a70bfa77654e3db7b09/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=HHhgYJA0XUIWGgooTVUYxbLiQEvJGSI_elWbzFp1j38%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7268021/5408ec1dc0bd4a70bfa77654e3db7b09/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=IXL6FrPGE0wJRru3MXPCIubEVJtiKWeCyzQzlo44Sbw%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7268021/5408ec1dc0bd4a70bfa77654e3db7b09/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=at5ldaP_va_e_hwGSnD0lN_yaVtxCzkXv_PlTNh9-2k%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7268021/5408ec1dc0bd4a70bfa77654e3db7b09/eyJ3Ijo2MjB9/1.jpg?token-hash=HZXZm-UsFnS8ZT7ogJoDrYs8KjWBRof6fpqc6_Y5igc%3D&token-time=1767830400",
+              "width": 1280,
+              "height": 720
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-11-17T16:05:00.000+00:00",
+            "url": "https://www.patreon.com/posts/nes-classic-pi-7268021",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "127751",
+          "type": "reward",
+          "attributes": {
+            "title": ""
+          }
+        },
+        {
+          "id": "7211578",
+          "type": "post",
+          "attributes": {
+            "title": "Google Home vs Amazon Echo, Best GPU, HyperX Alloy, G810 Orion Spectrum, Sennheiser PC 373D! -- TekThing 97",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7211578/4802531d10ce4575af80e96578743191/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=gzfFxxJDGEwAUJZFi9-Y1f4_vAnd_zWhUXW1QG6O4T4%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7211578/4802531d10ce4575af80e96578743191/eyJ3Ijo2MjB9/1.jpg?token-hash=BRJlPOqqooFtGatpjXYA7vjuPKvivIY5eJ4L50ArZEA%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7211578/4802531d10ce4575af80e96578743191/eyJ3Ijo2MjB9/1.jpg?token-hash=BRJlPOqqooFtGatpjXYA7vjuPKvivIY5eJ4L50ArZEA%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7211578/4802531d10ce4575af80e96578743191/eyJ3IjozNjB9/1.jpg?token-hash=ivwyibZXoc-1cZ_xEUsQHEBu9NO4xM5yE16z8exvsAY%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7211578/4802531d10ce4575af80e96578743191/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=SlYYEmfhmH2sfJTBqDohIJ5ZNri8iO_NQBdfdfqcwE0%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7211578/4802531d10ce4575af80e96578743191/eyJ3IjozNjB9/1.jpg?token-hash=ivwyibZXoc-1cZ_xEUsQHEBu9NO4xM5yE16z8exvsAY%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7211578/4802531d10ce4575af80e96578743191/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=IyHQIoGJuL5MXFkYVHAijpfqED76aU2UUcyw9-ftlfM%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7211578/4802531d10ce4575af80e96578743191/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=jsAzXl81p966YZLi-XzjG_WINm4vItx2-VPisw8EBh8%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7211578/4802531d10ce4575af80e96578743191/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=1qtUNdKS-SJD82C_f2XDPRH-WZwPQvv-GUrHWnj9NJ0%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7211578/4802531d10ce4575af80e96578743191/eyJ3Ijo2MjB9/1.jpg?token-hash=BRJlPOqqooFtGatpjXYA7vjuPKvivIY5eJ4L50ArZEA%3D&token-time=1767830400",
+              "width": 480,
+              "height": 360
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-11-10T17:10:55.000+00:00",
+            "url": "https://www.patreon.com/posts/google-home-vs-7211578",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "7157789",
+          "type": "post",
+          "attributes": {
+            "title": "Got Hacked? Do This Next! Best Soldering Iron, Herdprotect Download, Why You Still Have USB 2 Ports -- TekThing 96",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7157789/502b9fffa2c94565b6aa0ea138fd2c33/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=XeRFjBW6b9o4qkXQU6_w1PjH7HXL2ZMT0jMQSP_q9vk%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7157789/502b9fffa2c94565b6aa0ea138fd2c33/eyJ3Ijo2MjB9/1.jpg?token-hash=NK-kd1SPOfbjIH-ip0eSWOLGOdbDrPSb9J9A4nuxgPw%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7157789/502b9fffa2c94565b6aa0ea138fd2c33/eyJ3Ijo2MjB9/1.jpg?token-hash=NK-kd1SPOfbjIH-ip0eSWOLGOdbDrPSb9J9A4nuxgPw%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7157789/502b9fffa2c94565b6aa0ea138fd2c33/eyJ3IjozNjB9/1.jpg?token-hash=PmA3D5GX1F9BhzW1ppFmhxs9o1qcamZjjkrM6ocOmFE%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7157789/502b9fffa2c94565b6aa0ea138fd2c33/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=3pwZff47ylhSJgLlD_UtcsCgX0RfkUunTcxp_l_hR2o%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7157789/502b9fffa2c94565b6aa0ea138fd2c33/eyJ3IjozNjB9/1.jpg?token-hash=PmA3D5GX1F9BhzW1ppFmhxs9o1qcamZjjkrM6ocOmFE%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7157789/502b9fffa2c94565b6aa0ea138fd2c33/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=z5TbiJHSlkkX5lbNZQ_CVcuaxpwF4lCa4ktPeHqWT8M%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7157789/502b9fffa2c94565b6aa0ea138fd2c33/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=2oVOyqmbOJjLxXwaGrYNH8E68kRCHmgK70dEduyKyB0%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7157789/502b9fffa2c94565b6aa0ea138fd2c33/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=j6LD5ybVxMAJ57VRqkJNtYj-OfCD_ZvLy93jEbCYjII%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7157789/502b9fffa2c94565b6aa0ea138fd2c33/eyJ3Ijo2MjB9/1.jpg?token-hash=NK-kd1SPOfbjIH-ip0eSWOLGOdbDrPSb9J9A4nuxgPw%3D&token-time=1767830400",
+              "width": 1280,
+              "height": 720
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-11-03T17:04:30.000+00:00",
+            "url": "https://www.patreon.com/posts/got-hacked-do-2-7157789",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "7045756",
+          "type": "post",
+          "attributes": {
+            "title": "Yoga Book Review! Save & Backup Photos Automatically, Fonts For Dyslexia, First Ham Radio! -- TekThi",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7045756/9ec495d9f78641db858eeb5fc3d18401/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=STdD5cINBDSPZeOv96n6jySNhAvbEfRKclrjXDxKgmY%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7045756/9ec495d9f78641db858eeb5fc3d18401/eyJ3Ijo2MjB9/1.jpg?token-hash=IUP5pIPxtXXB8Pwit5SWOh_Tw6Sijx0i80wnDAX1rFo%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7045756/9ec495d9f78641db858eeb5fc3d18401/eyJ3Ijo2MjB9/1.jpg?token-hash=IUP5pIPxtXXB8Pwit5SWOh_Tw6Sijx0i80wnDAX1rFo%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7045756/9ec495d9f78641db858eeb5fc3d18401/eyJ3IjozNjB9/1.jpg?token-hash=4AiOO54AvN3NUiQ5ZBU9MDgcim8_bs1tAHRksFJTn10%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7045756/9ec495d9f78641db858eeb5fc3d18401/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=jGDJwHcCNxdo6UJ0ev14hZ6YUNoxDxOq3NnjeBRLZ9Y%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7045756/9ec495d9f78641db858eeb5fc3d18401/eyJ3IjozNjB9/1.jpg?token-hash=4AiOO54AvN3NUiQ5ZBU9MDgcim8_bs1tAHRksFJTn10%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7045756/9ec495d9f78641db858eeb5fc3d18401/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=Gl6cTJfqCROYEkr4jdk_ArgjywJRJxh2pAO82yP1XiU%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7045756/9ec495d9f78641db858eeb5fc3d18401/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=t5ChPXAs3WUfmKJ-6sFwaGbTQrp2IAjesLy6UyoxiA8%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7045756/9ec495d9f78641db858eeb5fc3d18401/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=442_X0cPpi7R1E8alRT49Qhf21kvcHcvEyIjperKUTY%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/7045756/9ec495d9f78641db858eeb5fc3d18401/eyJ3Ijo2MjB9/1.jpg?token-hash=IUP5pIPxtXXB8Pwit5SWOh_Tw6Sijx0i80wnDAX1rFo%3D&token-time=1767830400",
+              "width": 1280,
+              "height": 720
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-10-20T16:02:13.000+00:00",
+            "url": "https://www.patreon.com/posts/yoga-book-review-7045756",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6993694",
+          "type": "post",
+          "attributes": {
+            "title": "Nasty New Comcast Cap, GlassWire Firewall, RMAF 2016 Picks, Note 7 Cancelled!!! --TekThing 93",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6993694/9f3dd9a3dd144f99adbce0ea66ef7cca/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=F2r9WjNBIAChWeBsvd4wiWvBTEgPZEnSaUOTyNffRII%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6993694/9f3dd9a3dd144f99adbce0ea66ef7cca/eyJ3Ijo2MjB9/1.jpg?token-hash=BBcx72nYLjn5HoDFj8cXE9QH93QMj4WG-kKIfvGaJw0%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6993694/9f3dd9a3dd144f99adbce0ea66ef7cca/eyJ3Ijo2MjB9/1.jpg?token-hash=BBcx72nYLjn5HoDFj8cXE9QH93QMj4WG-kKIfvGaJw0%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6993694/9f3dd9a3dd144f99adbce0ea66ef7cca/eyJ3IjozNjB9/1.jpg?token-hash=hOFxwHjxwwhJ0XseG1TqhGSzMNWSjFkG-j6yxwvD3rM%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6993694/9f3dd9a3dd144f99adbce0ea66ef7cca/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=U9U1eHVN92XSCHW-HR_TtKHx36dqtcYPjVfOiE66VnY%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6993694/9f3dd9a3dd144f99adbce0ea66ef7cca/eyJ3IjozNjB9/1.jpg?token-hash=hOFxwHjxwwhJ0XseG1TqhGSzMNWSjFkG-j6yxwvD3rM%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6993694/9f3dd9a3dd144f99adbce0ea66ef7cca/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=Nd_daeHaPFVgvYHNLJL_bstc3bVKx4ypt7Ihl4b21vI%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6993694/9f3dd9a3dd144f99adbce0ea66ef7cca/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=wI89Vz4muKF59LYxZ2sSq6pWu8IhdoG7BRcXcAegcic%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6993694/9f3dd9a3dd144f99adbce0ea66ef7cca/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=sDgUTbZEVhrtlPWkS7T421NfLT-NtjRpiHLW5X1Y-LU%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6993694/9f3dd9a3dd144f99adbce0ea66ef7cca/eyJ3Ijo2MjB9/1.jpg?token-hash=BBcx72nYLjn5HoDFj8cXE9QH93QMj4WG-kKIfvGaJw0%3D&token-time=1767830400",
+              "width": 480,
+              "height": 360
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-10-13T16:30:12.000+00:00",
+            "url": "https://www.patreon.com/posts/nasty-new-cap-7-6993694",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6943850",
+          "type": "post",
+          "attributes": {
+            "title": "DJI Osmo Mobile Review, Pixel Phone Ordered, The Real uBlock Origin, Windows or Android Yoga Book?",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6943850/17f738a8d23847d78b2beace7804a8f6/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=Fkbk6lPk8udXe0UOUiq2te-p94yPxF_dBaHb6mcmLcM%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6943850/17f738a8d23847d78b2beace7804a8f6/eyJ3Ijo2MjB9/1.jpg?token-hash=VxU1bzfIAx06DuCrFnvMf93OrpLfY_1-u4LOpAlpTLU%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6943850/17f738a8d23847d78b2beace7804a8f6/eyJ3Ijo2MjB9/1.jpg?token-hash=VxU1bzfIAx06DuCrFnvMf93OrpLfY_1-u4LOpAlpTLU%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6943850/17f738a8d23847d78b2beace7804a8f6/eyJ3IjozNjB9/1.jpg?token-hash=IqERwXc5Y9fUlW7ce64JvALruscNrZxMRDj_Ia0jOXE%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6943850/17f738a8d23847d78b2beace7804a8f6/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=BCPozmZ_NQPRbajasCny0qDPRxSclcscvmEafkyWm1A%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6943850/17f738a8d23847d78b2beace7804a8f6/eyJ3IjozNjB9/1.jpg?token-hash=IqERwXc5Y9fUlW7ce64JvALruscNrZxMRDj_Ia0jOXE%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6943850/17f738a8d23847d78b2beace7804a8f6/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=_pDQjnfbZYyHGbUmGM9O611aDF9O8aizo2eVonh6RTU%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6943850/17f738a8d23847d78b2beace7804a8f6/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=hJ3MrIQ_frFUxcIzF1QNIT1QHTD3Rxh9Ur28ea0WPyk%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6943850/17f738a8d23847d78b2beace7804a8f6/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=wiSuD-tjFczH2pkyfi6jBMCp0ZC0DT9K2PgvX5NOkOs%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6943850/17f738a8d23847d78b2beace7804a8f6/eyJ3Ijo2MjB9/1.jpg?token-hash=VxU1bzfIAx06DuCrFnvMf93OrpLfY_1-u4LOpAlpTLU%3D&token-time=1767830400",
+              "width": 1240,
+              "height": 1240
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-10-07T00:00:40.000+00:00",
+            "url": "https://www.patreon.com/posts/dji-osmo-mobile-6943850",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6773903",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 89 Best Wireless Headphones, Logitech ZeroTouch Review, Intel 600p NVMe SSD, Windows 10 VM",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6773903/49338dbf05474d289c4733b2941fb626/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=mTECZPIiPSNkFMEpsOkYZTssx8aqZ4h-HiIt9XACLFA%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6773903/49338dbf05474d289c4733b2941fb626/eyJ3Ijo2MjB9/1.jpg?token-hash=jdTpi5-3sq3sEhKsN5G7HiB-N58AhspJy8xgfMgI1B0%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6773903/49338dbf05474d289c4733b2941fb626/eyJ3Ijo2MjB9/1.jpg?token-hash=jdTpi5-3sq3sEhKsN5G7HiB-N58AhspJy8xgfMgI1B0%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6773903/49338dbf05474d289c4733b2941fb626/eyJ3IjozNjB9/1.jpg?token-hash=rQxGKDn1zZTMoPFI31sqsyf7qtLQfA3wSgjZyx32Lkg%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6773903/49338dbf05474d289c4733b2941fb626/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=ziiKy5sZZqsyeA5G1yGy9lCFczTCWzX0ZNyKL3gOHQw%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6773903/49338dbf05474d289c4733b2941fb626/eyJ3IjozNjB9/1.jpg?token-hash=rQxGKDn1zZTMoPFI31sqsyf7qtLQfA3wSgjZyx32Lkg%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6773903/49338dbf05474d289c4733b2941fb626/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=ZCJrS0Up3FSRHTWlSckhc9l09Y9l5BN0-9UeVymS1sk%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6773903/49338dbf05474d289c4733b2941fb626/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=d38XoB_06hz30yv855kB7ItSjEKH7zL-oeW_dMMvAxI%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6773903/49338dbf05474d289c4733b2941fb626/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=HefTiYHqh1Xmsy2t9fdbml6IzV2tAOIlvtpvfrsSin0%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6773903/49338dbf05474d289c4733b2941fb626/eyJ3Ijo2MjB9/1.jpg?token-hash=jdTpi5-3sq3sEhKsN5G7HiB-N58AhspJy8xgfMgI1B0%3D&token-time=1767830400",
+              "width": 1240,
+              "height": 1240
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-09-15T15:56:19.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-89-best-6773903",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6717134",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 88 Is Out! POP Home Switch Review, iPhone 7, Lenovo Yoga Book, PlayStation 4 Pro, 4K HDR De",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6717134/2685d35931464783ac7d6d9cfc289498/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=iBFXZarDGXEcbxtezNCgKMkzmtJe5rKEH8n5BTWP9hY%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6717134/2685d35931464783ac7d6d9cfc289498/eyJ3Ijo2MjB9/1.jpg?token-hash=2NIgmflzqrQLnrNY4yBjfpdmr-wj5JiZqSnWL_GE4Y0%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6717134/2685d35931464783ac7d6d9cfc289498/eyJ3Ijo2MjB9/1.jpg?token-hash=2NIgmflzqrQLnrNY4yBjfpdmr-wj5JiZqSnWL_GE4Y0%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6717134/2685d35931464783ac7d6d9cfc289498/eyJ3IjozNjB9/1.jpg?token-hash=xLH3-EGt087_ybySKgMj44C7xAkliETWWzXQAqrsmIE%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6717134/2685d35931464783ac7d6d9cfc289498/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=mltGtxd93u9CwHjyUZ5E4Y0nmAIBaQnB22paHRGq07Q%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6717134/2685d35931464783ac7d6d9cfc289498/eyJ3IjozNjB9/1.jpg?token-hash=xLH3-EGt087_ybySKgMj44C7xAkliETWWzXQAqrsmIE%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6717134/2685d35931464783ac7d6d9cfc289498/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=8Eys4N2HAzWcfotAi1WnO087OOzIw2oIefs7a1Itcbk%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6717134/2685d35931464783ac7d6d9cfc289498/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=ectXIzMbyDXlVLsaVvft0Wkpb5yo_uUym8YSWJM-OPo%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6717134/2685d35931464783ac7d6d9cfc289498/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=E5oUILrSBiuEQRE8ovse7-maIJyRtGDItOUPrQy76J8%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6717134/2685d35931464783ac7d6d9cfc289498/eyJ3Ijo2MjB9/1.jpg?token-hash=2NIgmflzqrQLnrNY4yBjfpdmr-wj5JiZqSnWL_GE4Y0%3D&token-time=1767830400",
+              "width": 1240,
+              "height": 1240
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-09-08T15:44:36.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-88-is-7-6717134",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6675300",
+          "type": "post",
+          "attributes": {
+            "title": "Kaby Lake Intel Processor, GEM Box Android TV, KEF EGG, AutoPatcher, Block USB Rubber Ducky?",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6675300/ebb6e7994c2d4acfa866267b614bc02c/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=Sc7xgJfzGLCYjdqzCPOu6VwYXSm_nmlKrlR3cUKQ-S0%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6675300/ebb6e7994c2d4acfa866267b614bc02c/eyJ3Ijo2MjB9/1.jpg?token-hash=pZMMQ90XuTP84WF2V9PToVx6QmjCIQwGi4XKcERukGQ%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6675300/ebb6e7994c2d4acfa866267b614bc02c/eyJ3Ijo2MjB9/1.jpg?token-hash=pZMMQ90XuTP84WF2V9PToVx6QmjCIQwGi4XKcERukGQ%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6675300/ebb6e7994c2d4acfa866267b614bc02c/eyJ3IjozNjB9/1.jpg?token-hash=QTgUNqcWEOR0CRWmlqFjRHJ4i1bnHNqUmMJlXEb-cuo%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6675300/ebb6e7994c2d4acfa866267b614bc02c/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=J-OHeKlZOzLN5XeZtPbfYnIFZVpDkFnhBkuTmUInKWA%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6675300/ebb6e7994c2d4acfa866267b614bc02c/eyJ3IjozNjB9/1.jpg?token-hash=QTgUNqcWEOR0CRWmlqFjRHJ4i1bnHNqUmMJlXEb-cuo%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6675300/ebb6e7994c2d4acfa866267b614bc02c/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=xkkI6vMN3hGitSDlUVDPtFWdcmeo681ipKnR2DOQCjI%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6675300/ebb6e7994c2d4acfa866267b614bc02c/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=t3f6hPUuyb3_vr4kvvo7KzD4JYRO5HuwFAFZkpE3R3s%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6675300/ebb6e7994c2d4acfa866267b614bc02c/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=zkjOXn1TcYVuAprQssRyxzu6G0YBWF5gxZvUc7rRv7U%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6675300/ebb6e7994c2d4acfa866267b614bc02c/eyJ3Ijo2MjB9/1.jpg?token-hash=pZMMQ90XuTP84WF2V9PToVx6QmjCIQwGi4XKcERukGQ%3D&token-time=1767830400",
+              "width": 1240,
+              "height": 1240
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-09-02T23:19:05.000+00:00",
+            "url": "https://www.patreon.com/posts/kaby-lake-intel-6675300",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6598594",
+          "type": "post",
+          "attributes": {
+            "title": "Intel Project Alloy VR, 32 TB SSDs, 64 Layer V-Nand Flash, Sub $100 Headphone Amps, Linux WiFi Help!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6598594/05e704b297d54f01b24a48c30a4e4161/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=4pxrbaQZeHdEMRhBzUjFSvKxjt9DKIon1iMn0LSRtqI%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6598594/05e704b297d54f01b24a48c30a4e4161/eyJ3Ijo2MjB9/1.jpg?token-hash=n1xNTGK-StBsYRI87xmGtXjI2kYDgVlZheg1T0SjUCU%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6598594/05e704b297d54f01b24a48c30a4e4161/eyJ3Ijo2MjB9/1.jpg?token-hash=n1xNTGK-StBsYRI87xmGtXjI2kYDgVlZheg1T0SjUCU%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6598594/05e704b297d54f01b24a48c30a4e4161/eyJ3IjozNjB9/1.jpg?token-hash=BrrtY5LgJaqD74rLa1d6mgiwOZEHFtvesJpDGKcbGHY%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6598594/05e704b297d54f01b24a48c30a4e4161/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=DEpSl6gxyhjDQ9kZD3wCiTdNDKkRKogQ9bOJjmxUbx4%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6598594/05e704b297d54f01b24a48c30a4e4161/eyJ3IjozNjB9/1.jpg?token-hash=BrrtY5LgJaqD74rLa1d6mgiwOZEHFtvesJpDGKcbGHY%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6598594/05e704b297d54f01b24a48c30a4e4161/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=RA6kRKQV5OJsL7TQMcy7NGJE3sY1IgaG8Xp-9ebo61Q%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6598594/05e704b297d54f01b24a48c30a4e4161/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=fLoDxQ3lHMRx3yBT9ExWLr9uvc7J-MW6BSYt_d195co%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6598594/05e704b297d54f01b24a48c30a4e4161/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=A1RwV-OrdzNBU7DiJeWAW3eL5s5lP0NthXMcCZTKo5U%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6598594/05e704b297d54f01b24a48c30a4e4161/eyJ3Ijo2MjB9/1.jpg?token-hash=n1xNTGK-StBsYRI87xmGtXjI2kYDgVlZheg1T0SjUCU%3D&token-time=1767830400",
+              "width": null,
+              "height": null
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-08-23T21:24:19.000+00:00",
+            "url": "https://www.patreon.com/posts/intel-project-vr-6598594",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6518131",
+          "type": "post",
+          "attributes": {
+            "title": "New TekThing, Thank You For Making It Possible!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6518131/a320d3d5143e4a7ebd9d70a857fbde8d/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=BbgS1pOGoZb0ZB6QapPFLPe0SVVC3etxOuKyW_CryWY%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6518131/a320d3d5143e4a7ebd9d70a857fbde8d/eyJ3Ijo2MjB9/1.jpg?token-hash=tiu_EBb7gFG4RQFAFNouzbPIZpJpkZre9pEFl9i5ZSI%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6518131/a320d3d5143e4a7ebd9d70a857fbde8d/eyJ3Ijo2MjB9/1.jpg?token-hash=tiu_EBb7gFG4RQFAFNouzbPIZpJpkZre9pEFl9i5ZSI%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6518131/a320d3d5143e4a7ebd9d70a857fbde8d/eyJ3IjozNjB9/1.jpg?token-hash=XTxVIGjXA6QoSjpxRDKC5fz2FG0nZvYGD4vPOh7-fVI%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6518131/a320d3d5143e4a7ebd9d70a857fbde8d/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=oFiz6LTDTA6BPKY_bujnkXtm1xCw1oaiyIrqutSDdQs%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6518131/a320d3d5143e4a7ebd9d70a857fbde8d/eyJ3IjozNjB9/1.jpg?token-hash=XTxVIGjXA6QoSjpxRDKC5fz2FG0nZvYGD4vPOh7-fVI%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6518131/a320d3d5143e4a7ebd9d70a857fbde8d/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=AvNk4ldB32Ozos-US_GkNRo6qZukSdGQ9JK1caGCUqM%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6518131/a320d3d5143e4a7ebd9d70a857fbde8d/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=7W2trc15VAwGAqUOlSiCKOA0rO1tIbuUP--Zsllwk8k%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6518131/a320d3d5143e4a7ebd9d70a857fbde8d/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=AP6QRetrTTPhd_JSA8_4ImJgCcxTIpWXqxdYWer6oVg%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6518131/a320d3d5143e4a7ebd9d70a857fbde8d/eyJ3Ijo2MjB9/1.jpg?token-hash=tiu_EBb7gFG4RQFAFNouzbPIZpJpkZre9pEFl9i5ZSI%3D&token-time=1767830400",
+              "width": 1920,
+              "height": 1080
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-08-11T16:50:42.000+00:00",
+            "url": "https://www.patreon.com/posts/new-tekthing-you-6518131",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6472591",
+          "type": "post",
+          "attributes": {
+            "title": "How Much RAM Do You Need? Block Thumbdrive Attacks, Smart Lock Hacks, Sideclick, FLIRC & Harmony!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6472591/0b7329e974e2410d9de164eb50431164/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=mFECYFXkaQAn9WUUck1vk3ihXKcsnsYSjTqL3gNcDYw%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6472591/0b7329e974e2410d9de164eb50431164/eyJ3Ijo2MjB9/1.jpg?token-hash=AvcPjssAYXllLpKxA3Rx4OOYjQwqfVWUE7TXMolBkrg%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6472591/0b7329e974e2410d9de164eb50431164/eyJ3Ijo2MjB9/1.jpg?token-hash=AvcPjssAYXllLpKxA3Rx4OOYjQwqfVWUE7TXMolBkrg%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6472591/0b7329e974e2410d9de164eb50431164/eyJ3IjozNjB9/1.jpg?token-hash=WwVMH6ZQsEr1W2xkNcqRrCHa8Pt0-UPxlyzwnfehMIk%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6472591/0b7329e974e2410d9de164eb50431164/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=xrWqms0rC3L-LrsIPLvW0ib0NVq56ealxX_wICqPIB8%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6472591/0b7329e974e2410d9de164eb50431164/eyJ3IjozNjB9/1.jpg?token-hash=WwVMH6ZQsEr1W2xkNcqRrCHa8Pt0-UPxlyzwnfehMIk%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6472591/0b7329e974e2410d9de164eb50431164/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=pStKVRqB_5cdimkPE_mObDqckdFPsOWBGVqdvdyQ19o%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6472591/0b7329e974e2410d9de164eb50431164/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=cD0Ik8NqKQ_lxhOnkmSbQgC6e1gyU3gfdFL_ZTmTxTY%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6472591/0b7329e974e2410d9de164eb50431164/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=5JkjxlFJsMTwFjj1znLN9ebB7G58U_xD4VgP_iuYLmc%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6472591/0b7329e974e2410d9de164eb50431164/eyJ3Ijo2MjB9/1.jpg?token-hash=AvcPjssAYXllLpKxA3Rx4OOYjQwqfVWUE7TXMolBkrg%3D&token-time=1767830400",
+              "width": 1920,
+              "height": 1080
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-08-07T16:20:08.000+00:00",
+            "url": "https://www.patreon.com/posts/how-much-ram-do-6472591",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6318479",
+          "type": "post",
+          "attributes": {
+            "title": "July 2016 patron supported",
+            "thumbnail": null,
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-07-31T23:59:00.000+00:00",
+            "url": "https://www.patreon.com/posts/july-2016-patron-6318479",
+            "pledge_url": "https://www.patreon.com/checkout/dtns"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            }
+          }
+        },
+        {
+          "id": "6122639",
+          "type": "post",
+          "attributes": {
+            "title": "Tech Bargains!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6122639/fcdcf07a0519476294ef3a104ac3de20/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=Spq_Rugug0Rck35mQg9LrQomJBMg2a0ISHAzSxyHEF0%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6122639/fcdcf07a0519476294ef3a104ac3de20/eyJ3Ijo2MjB9/1.jpg?token-hash=PuZNAlXtq34lCKlcSQvwsmFipeD_jNlMrFeeDpeInsM%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6122639/fcdcf07a0519476294ef3a104ac3de20/eyJ3Ijo2MjB9/1.jpg?token-hash=PuZNAlXtq34lCKlcSQvwsmFipeD_jNlMrFeeDpeInsM%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6122639/fcdcf07a0519476294ef3a104ac3de20/eyJ3IjozNjB9/1.jpg?token-hash=9_f024XaXWaH3MY3dCFg1PugKAUu7cBhWpNcrv1U75Y%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6122639/fcdcf07a0519476294ef3a104ac3de20/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=Jf3p-pRD2sFs1dXrvpUi8GDGeaOn2a-S8g52KIeyTq0%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6122639/fcdcf07a0519476294ef3a104ac3de20/eyJ3IjozNjB9/1.jpg?token-hash=9_f024XaXWaH3MY3dCFg1PugKAUu7cBhWpNcrv1U75Y%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6122639/fcdcf07a0519476294ef3a104ac3de20/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=MGDPoLVgSBpQ9pM_BYJnv59O7DDj3Tfg-vc3NPssLYw%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6122639/fcdcf07a0519476294ef3a104ac3de20/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=YivOJE8Jg13ObMHyK3mtHNknYMZ_wKjcSS1Ga6daus8%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6122639/fcdcf07a0519476294ef3a104ac3de20/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=RalMnR1MjR3Wtx-Gb1z3ma8QdWDAEIL67A8JgwKtJHw%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6122639/fcdcf07a0519476294ef3a104ac3de20/eyJ3Ijo2MjB9/1.jpg?token-hash=PuZNAlXtq34lCKlcSQvwsmFipeD_jNlMrFeeDpeInsM%3D&token-time=1767830400",
+              "width": 1920,
+              "height": 1080
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-07-21T15:56:47.000+00:00",
+            "url": "https://www.patreon.com/posts/tech-bargains-6122639",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6089104",
+          "type": "post",
+          "attributes": {
+            "title": "QNAP TAS-268 Android NAS Review, Recording Traffic Stops, Unlimited Backup For $60, Dashcam Recco!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6089104/85ea7be7eab145f3b4f5c136477e7f19/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=ntGzfGbXp6laJtHM7lkeoFOfrdZeLwWzMfoXzFQCkjM%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6089104/85ea7be7eab145f3b4f5c136477e7f19/eyJ3Ijo2MjB9/1.jpg?token-hash=sXuJJFhtsrpEXX-toLE50HZfRXDODRbZtDOQayu8j7E%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6089104/85ea7be7eab145f3b4f5c136477e7f19/eyJ3Ijo2MjB9/1.jpg?token-hash=sXuJJFhtsrpEXX-toLE50HZfRXDODRbZtDOQayu8j7E%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6089104/85ea7be7eab145f3b4f5c136477e7f19/eyJ3IjozNjB9/1.jpg?token-hash=nJbXumWa5eSaGHGP2RiNkgSR_RCZY0sKVBbT4Avk6GI%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6089104/85ea7be7eab145f3b4f5c136477e7f19/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=w3DewwWUBP-fieaN4N2fcbLO_nmVEb3nAYoMwcFEq_k%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6089104/85ea7be7eab145f3b4f5c136477e7f19/eyJ3IjozNjB9/1.jpg?token-hash=nJbXumWa5eSaGHGP2RiNkgSR_RCZY0sKVBbT4Avk6GI%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6089104/85ea7be7eab145f3b4f5c136477e7f19/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=NluMZIipp42b0TNcXEUzsMdTVNk1ApQ2k1IqWRndWVI%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6089104/85ea7be7eab145f3b4f5c136477e7f19/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=jBVreBBPjLFputaTc31dsfDMmclPs0Mz6zyZAWTmfZA%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6089104/85ea7be7eab145f3b4f5c136477e7f19/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=O47DytrOY5JzxCbIpJyis-rYhMXDL3KAPQcLIBd-eS8%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6089104/85ea7be7eab145f3b4f5c136477e7f19/eyJ3Ijo2MjB9/1.jpg?token-hash=sXuJJFhtsrpEXX-toLE50HZfRXDODRbZtDOQayu8j7E%3D&token-time=1767830400",
+              "width": null,
+              "height": null
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-07-15T19:55:33.000+00:00",
+            "url": "https://www.patreon.com/posts/qnap-tas-268-nas-6089104",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "6041001",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 79: Chrome Remote Desktop vs. VPN,Audeze Lightning Headphones, Printer Picks!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6041001/3efab0621e8c430f853e5d02a91557a1/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=NqX5IDoKy23uT9wObaZuPiQbDpwd5Y_-GGGS8wuQoHw%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6041001/3efab0621e8c430f853e5d02a91557a1/eyJ3Ijo2MjB9/1.jpg?token-hash=_vWjveQRuZdDT8TRL-p-z2Op-g_A2JQfDeyqxH3jKDM%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6041001/3efab0621e8c430f853e5d02a91557a1/eyJ3Ijo2MjB9/1.jpg?token-hash=_vWjveQRuZdDT8TRL-p-z2Op-g_A2JQfDeyqxH3jKDM%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6041001/3efab0621e8c430f853e5d02a91557a1/eyJ3IjozNjB9/1.jpg?token-hash=f4WM7v4P_i_WosMlM74J915kU0D5COkkzO8DJV7RzWY%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6041001/3efab0621e8c430f853e5d02a91557a1/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=PJ1yzddxALtHsBnHISu83A9PBtoLIoI8acglBwcc_lU%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6041001/3efab0621e8c430f853e5d02a91557a1/eyJ3IjozNjB9/1.jpg?token-hash=f4WM7v4P_i_WosMlM74J915kU0D5COkkzO8DJV7RzWY%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6041001/3efab0621e8c430f853e5d02a91557a1/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=WAvXi815pKvpgd9Z0y6tgG2QGEHGMASnsEALUKhqyyA%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6041001/3efab0621e8c430f853e5d02a91557a1/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=nOb9JgdJ_3BKOHVPvn_E-cffqVWFxM6M3ICBBZmuEDI%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6041001/3efab0621e8c430f853e5d02a91557a1/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=wpMRsEOd53rTadgEX72suipbk7ENwtHje3mwHeO-XbY%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/6041001/3efab0621e8c430f853e5d02a91557a1/eyJ3Ijo2MjB9/1.jpg?token-hash=_vWjveQRuZdDT8TRL-p-z2Op-g_A2JQfDeyqxH3jKDM%3D&token-time=1767830400",
+              "width": 1920,
+              "height": 1080
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-07-07T15:51:41.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-79-vs-6041001",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "5871710",
+          "type": "post",
+          "attributes": {
+            "title": "June 2016 patron supported",
+            "thumbnail": null,
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-06-30T23:59:00.000+00:00",
+            "url": "https://www.patreon.com/posts/june-2016-patron-5871710",
+            "pledge_url": "https://www.patreon.com/checkout/dtns"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            }
+          }
+        }
+      ],
+      "meta": {
+        "years": [
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "count": 43
+      }
+    },
+    {
+      "data": [
+        {
+          "id": "17696687",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-06-17T00:28:25.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-07-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "5785799",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/5785799"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "17574870",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-06-10T17:37:40.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-07-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "5748754",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/5748754"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "17437442",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-06-02T21:06:08.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-07-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "5707260",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/5707260"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "16583182",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 350,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-05-31T23:59:00.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-06-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 350,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "5568558",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/5568558"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "16071069",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-05-12T15:05:15.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-06-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "5445889",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/5445889"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "15953029",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-05-05T16:35:48.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-06-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "5402458",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/5402458"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "15075661",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 350,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-04-30T23:59:00.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-05-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 350,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "5241635",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/5241635"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "14618627",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-04-13T22:01:40.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-05-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "5144985",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/5144985"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "14487224",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-04-06T23:24:27.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-05-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "5097001",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/5097001"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "13667324",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 350,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-03-31T06:59:00.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-04-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 350,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "4929474",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/4929474"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "13444562",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-03-24T17:28:34.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-04-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "4883361",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/4883361"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "13062039",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-03-03T01:35:26.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-04-01T07:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": null,
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "4760111",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/4760111"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "12333038",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 350,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-03-01T07:59:59.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-03-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 350,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "4686020",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/4686020"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "11765224",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-02-04T19:55:25.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-03-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": null,
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "4329098",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/4329098"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "11058483",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 350,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-01-31T00:00:00.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-02-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 350,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "4249402",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/4249402"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "10631880",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2016-01-09T03:03:30.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-02-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": null,
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "4134366",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/4134366"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        },
+        {
+          "id": "9931458",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 300,
+            "bill_type": "monthly",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2015-12-31T00:00:00.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-01-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 300,
+            "vat_charge_amount_cents": 0,
+            "vat_country": "US",
+            "vat_statoid": "MO"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "3969480",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/3969480"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": null
+            }
+          }
+        },
+        {
+          "id": "8902842",
+          "type": "bill",
+          "attributes": {
+            "amount_cents": 100,
+            "bill_type": "per_post",
+            "billing_subscription_id": null,
+            "cadence": 1,
+            "composite_status": "bill_paid",
+            "created_at": "2015-12-03T23:10:19.000+00:00",
+            "currency": "USD",
+            "due_date": "2016-01-01T08:00:00.000+00:00",
+            "is_non_profit": false,
+            "is_refundable": false,
+            "monthly_payment_basis": "post",
+            "patron_fee_cents": 0,
+            "status": "successful",
+            "taxable_amount_cents": 100,
+            "vat_charge_amount_cents": 0,
+            "vat_country": null,
+            "vat_statoid": null
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            },
+            "card": {
+              "data": {
+                "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+                "type": "card"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/cards/7f8ff8cf-79f9-4daf-b79a-0981efc01239"
+              }
+            },
+            "invoiced_txn": {
+              "data": null
+            },
+            "post": {
+              "data": {
+                "id": "3867171",
+                "type": "post"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/posts/3867171"
+              }
+            },
+            "refund_request": {
+              "data": null
+            },
+            "reward": {
+              "data": {
+                "id": "127751",
+                "type": "reward"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/rewards/127751"
+              }
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "id": "130448",
+          "type": "campaign",
+          "attributes": {
+            "avatar_photo_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/130448/f6fc2571547049149217ba0bd239bf7b/eyJ3Ijo2MjB9/1.png?token-hash=MTJQDGvIo-WFRJvx7c_e43kQhupDd-3xQsP4bZwaTvo%3D",
+            "cover_photo_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/130448/abf14e208a2f4a5291a567ef8330526b/eyJ3IjoxOTIwLCJ3ZSI6MX0%3D/1.png?token-hash=YfWdlHUbin_EmJYQOcyRnmhNVdkBORleJB2BWSEG1Bg%3D&token-time=1767484800",
+            "currency": "USD",
+            "is_monthly": false,
+            "is_non_profit": false,
+            "is_nsfw": false,
+            "name": "Shannon Morse and Patrick Norton",
+            "pay_per_name": "episode",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing",
+            "url": "https://www.patreon.com/TekThing"
+          }
+        },
+        {
+          "id": "7f8ff8cf-79f9-4daf-b79a-0981efc01239",
+          "type": "card",
+          "attributes": {
+            "number": null,
+            "expiration_date": "2019-06-30T00:00:00.000+00:00",
+            "card_type": "Card",
+            "merchant_name": "MasterCard",
+            "needs_sfw_auth": null,
+            "needs_nsfw_auth": null
+          }
+        },
+        {
+          "id": "5785799",
+          "type": "post",
+          "attributes": {
+            "title": "PocketCHIP Review, Block Cell Phone Hijacking, 7 Great Games from E3, Add Audio To Skype!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5785799/845b762dc4044f2a858c0d81ce325409/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=U8c2TfOG_pQ0Ya796nWDhJYSE1fjwpKLFMNC0N-Tnbs%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5785799/845b762dc4044f2a858c0d81ce325409/eyJ3Ijo2MjB9/1.jpg?token-hash=1qYrCfwsE2wgd4X1IMOwldPsJaqMUXDO3tfDjeWOoYs%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5785799/845b762dc4044f2a858c0d81ce325409/eyJ3Ijo2MjB9/1.jpg?token-hash=1qYrCfwsE2wgd4X1IMOwldPsJaqMUXDO3tfDjeWOoYs%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5785799/845b762dc4044f2a858c0d81ce325409/eyJ3IjozNjB9/1.jpg?token-hash=nhAgEQ1_0BLSOqqEJ3dhkbHKWuzcsaqLqvOlm4N0aeA%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5785799/845b762dc4044f2a858c0d81ce325409/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=y9uA2f2vZtCpr57FWouvdXNzzL0sphxtmCwiq95cEgo%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5785799/845b762dc4044f2a858c0d81ce325409/eyJ3IjozNjB9/1.jpg?token-hash=nhAgEQ1_0BLSOqqEJ3dhkbHKWuzcsaqLqvOlm4N0aeA%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5785799/845b762dc4044f2a858c0d81ce325409/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=UdS1AxM9mfv0IuRgt_g1Z5boowOhtTV-f0RAkNI_71s%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5785799/845b762dc4044f2a858c0d81ce325409/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=6z37t75NbAT5ajrKuxRaFLaySVot4JQtVWmH5VHr3wo%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5785799/845b762dc4044f2a858c0d81ce325409/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=HNiXcFObhdq2UGPBR2BERonSifWzLWD2QAqKFvjaTTA%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5785799/845b762dc4044f2a858c0d81ce325409/eyJ3Ijo2MjB9/1.jpg?token-hash=1qYrCfwsE2wgd4X1IMOwldPsJaqMUXDO3tfDjeWOoYs%3D&token-time=1767830400",
+              "width": 1920,
+              "height": 1080
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-06-17T00:28:25.000+00:00",
+            "url": "https://www.patreon.com/posts/pocketchip-block-5785799",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "127751",
+          "type": "reward",
+          "attributes": {
+            "title": ""
+          }
+        },
+        {
+          "id": "5748754",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 75: Walabot: Handheld X-Ray Vision? Dell XPS 13 Developer Edition Review, H.265 On Raspberr",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5748754/f38d1fd84221467e9362461562b57c9f/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=OY-2sgil_8GvpgP4v1BFsIbg5lv4U0PNhQu-GFt8Kng%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5748754/f38d1fd84221467e9362461562b57c9f/eyJ3Ijo2MjB9/1.jpg?token-hash=u6UTtQ3f4lj5HJ6VlL8YdMRtKCA-azSNsLqFFv99eN8%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5748754/f38d1fd84221467e9362461562b57c9f/eyJ3Ijo2MjB9/1.jpg?token-hash=u6UTtQ3f4lj5HJ6VlL8YdMRtKCA-azSNsLqFFv99eN8%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5748754/f38d1fd84221467e9362461562b57c9f/eyJ3IjozNjB9/1.jpg?token-hash=5gROMVE1dZDoTm4hSEqJq8ZjjB3eMEYNExptFsn73DI%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5748754/f38d1fd84221467e9362461562b57c9f/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=iywvcetDXiU4FaXZXbB0Dyyd-Ed_xPXeG2aOmbwoSzg%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5748754/f38d1fd84221467e9362461562b57c9f/eyJ3IjozNjB9/1.jpg?token-hash=5gROMVE1dZDoTm4hSEqJq8ZjjB3eMEYNExptFsn73DI%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5748754/f38d1fd84221467e9362461562b57c9f/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=SiQoFqCMk9bgTsRFr2N00Ds_v0PJ2Sk-7y1sIdOrA-Y%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5748754/f38d1fd84221467e9362461562b57c9f/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=uWvCG-ktQGDlN-I_bvFzAZifRKmReKf7fFqzgmNQ0hQ%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5748754/f38d1fd84221467e9362461562b57c9f/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=aZ7nzeUr732EvhgskwnEHUTOoLz_okRcSx3upP4BLqY%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5748754/f38d1fd84221467e9362461562b57c9f/eyJ3Ijo2MjB9/1.jpg?token-hash=u6UTtQ3f4lj5HJ6VlL8YdMRtKCA-azSNsLqFFv99eN8%3D&token-time=1767830400",
+              "width": 1920,
+              "height": 1080
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-06-10T17:37:40.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-75-x-13-5748754",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "5707260",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 74: Travel Tools That Work! GTX 1070 GPU FTW, Brute Force Attacks, Cell Phone Cancer FUD!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5707260/0b14794cb21d4551b6b52425e972f5f9/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=U2AR2bZr5qv-pvTkY_NJ7xWrnKqoVlMR0oXzF8gx4Mk%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5707260/0b14794cb21d4551b6b52425e972f5f9/eyJ3Ijo2MjB9/1.jpg?token-hash=m8XLMamyuZIdADZS7BgW6RBWmomhz5Kxb-wEwcdRRM0%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5707260/0b14794cb21d4551b6b52425e972f5f9/eyJ3Ijo2MjB9/1.jpg?token-hash=m8XLMamyuZIdADZS7BgW6RBWmomhz5Kxb-wEwcdRRM0%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5707260/0b14794cb21d4551b6b52425e972f5f9/eyJ3IjozNjB9/1.jpg?token-hash=gg5Ip2SZEN3SfMcN9X47zccbMzUuSfKGLN01Cc3TplI%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5707260/0b14794cb21d4551b6b52425e972f5f9/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=uKr8R5qQpvg-20OIhI74AGDyBkAcDIKUbtjk--xhvg0%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5707260/0b14794cb21d4551b6b52425e972f5f9/eyJ3IjozNjB9/1.jpg?token-hash=gg5Ip2SZEN3SfMcN9X47zccbMzUuSfKGLN01Cc3TplI%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5707260/0b14794cb21d4551b6b52425e972f5f9/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=pQM6jF-VWSi9aMqf5xnFmv1PCRzZ9UdjUPcoDV89r9I%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5707260/0b14794cb21d4551b6b52425e972f5f9/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=KavxFh7DYyJjGo5ZAgLdfo2yc7kZd5P1RLzOtB_eZvk%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5707260/0b14794cb21d4551b6b52425e972f5f9/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=5hiTI9TbSqeGVs7aMXjb4_626MPJuuYIRTtqsbOyjNo%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5707260/0b14794cb21d4551b6b52425e972f5f9/eyJ3Ijo2MjB9/1.jpg?token-hash=m8XLMamyuZIdADZS7BgW6RBWmomhz5Kxb-wEwcdRRM0%3D&token-time=1767830400",
+              "width": 1920,
+              "height": 1080
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-06-02T21:06:08.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-74-that-5707260",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "72533",
+          "type": "campaign",
+          "attributes": {
+            "avatar_photo_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/72533/53b6120e84794af89b76448cb007a6ae/eyJ3Ijo2MjB9/3.jpg?token-hash=rk-mBlWF_qlCewDBEVPNGOLt608I7hvQB6gzP0HVBLY%3D",
+            "cover_photo_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/72533/5f26accbde4f4011950b5284c59392c0/eyJ3IjoxOTIwLCJ3ZSI6MX0%3D/15.png?token-hash=IBnGJXWRQeR3DGhytM5OHct0MRZbpiHgOxiEccvxWl0%3D&token-time=1767484800",
+            "currency": "USD",
+            "is_monthly": true,
+            "is_non_profit": false,
+            "is_nsfw": false,
+            "name": "Daily Tech News Show",
+            "pay_per_name": "month",
+            "pledge_url": "https://www.patreon.com/checkout/dtns",
+            "url": "https://www.patreon.com/dtns"
+          }
+        },
+        {
+          "id": "5568558",
+          "type": "post",
+          "attributes": {
+            "title": "May 2016 patron supported",
+            "thumbnail": null,
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-05-31T23:59:00.000+00:00",
+            "url": "https://www.patreon.com/posts/may-2016-patron-5568558",
+            "pledge_url": "https://www.patreon.com/checkout/dtns"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            }
+          }
+        },
+        {
+          "id": "5445889",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 71: Personal Cloud Options! Bluetooth Speakers, Longest Lasting Hard Drives???",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5445889/74b19cf7ea674eb58c490b79919e4a3c/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=5n93o7xrs8pkcx88VsWGvjkQBUCcOL9rzt1MBaqXhGs%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5445889/74b19cf7ea674eb58c490b79919e4a3c/eyJ3Ijo2MjB9/1.jpg?token-hash=OyJwRbS0q3Er9Gmn7O-zvGMZ3P-1X7CkekyaOJSoitE%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5445889/74b19cf7ea674eb58c490b79919e4a3c/eyJ3Ijo2MjB9/1.jpg?token-hash=OyJwRbS0q3Er9Gmn7O-zvGMZ3P-1X7CkekyaOJSoitE%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5445889/74b19cf7ea674eb58c490b79919e4a3c/eyJ3IjozNjB9/1.jpg?token-hash=8KpPBHyr5ieUE-87ClLBByidG1IZpXeucdA6c0GR0CE%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5445889/74b19cf7ea674eb58c490b79919e4a3c/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=RIn2TUEBdIXDv4r-sE-Rn6THjF8-ijKykkK8kuAOX5A%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5445889/74b19cf7ea674eb58c490b79919e4a3c/eyJ3IjozNjB9/1.jpg?token-hash=8KpPBHyr5ieUE-87ClLBByidG1IZpXeucdA6c0GR0CE%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5445889/74b19cf7ea674eb58c490b79919e4a3c/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=uJnfohcIma37wEUZw73L0nM-4zz_YaU7EW-ftWpcjx4%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5445889/74b19cf7ea674eb58c490b79919e4a3c/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=y3dcayCrcFda7gOaGZJjE8twoxkOnP3Sg0xIkmY0x7M%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5445889/74b19cf7ea674eb58c490b79919e4a3c/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=jU-4ZLAlSQT_K5FPY9EnZlGbrxlybaWzqOcbtD4-s7U%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5445889/74b19cf7ea674eb58c490b79919e4a3c/eyJ3Ijo2MjB9/1.jpg?token-hash=OyJwRbS0q3Er9Gmn7O-zvGMZ3P-1X7CkekyaOJSoitE%3D&token-time=1767830400",
+              "width": 1920,
+              "height": 1080
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-05-12T15:05:15.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-71-hard-5445889",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "5402458",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 70! The Best SSD, GreenIQ Smart Garden Hub, Reuse That Old Power Supply, 8TB HD, Hackintosh",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5402458/89b7b923b7b64594bfabc723479a1045/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=HEyYhqZAMdAhrhoB2ppylxP5O8TL0fAyaPRirQOa5HI%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5402458/89b7b923b7b64594bfabc723479a1045/eyJ3Ijo2MjB9/1.jpg?token-hash=sYUy8Tdq7QI64A7Xz5c4oR3ciKU94Yat2vfVgMYmikk%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5402458/89b7b923b7b64594bfabc723479a1045/eyJ3Ijo2MjB9/1.jpg?token-hash=sYUy8Tdq7QI64A7Xz5c4oR3ciKU94Yat2vfVgMYmikk%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5402458/89b7b923b7b64594bfabc723479a1045/eyJ3IjozNjB9/1.jpg?token-hash=zivs6Ut4OONUZ27mRYAFRC1kEzUNSCm1gelqO2Hd9jg%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5402458/89b7b923b7b64594bfabc723479a1045/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=PYI8xmfC6YJkvC5VnAy_RxrU8bgShhYvIkkvzdS9knU%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5402458/89b7b923b7b64594bfabc723479a1045/eyJ3IjozNjB9/1.jpg?token-hash=zivs6Ut4OONUZ27mRYAFRC1kEzUNSCm1gelqO2Hd9jg%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5402458/89b7b923b7b64594bfabc723479a1045/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=4b8oumvKSzVpvTrvTrqs0p7gFg2VZivV1ksfiF72A_0%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5402458/89b7b923b7b64594bfabc723479a1045/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=0uo_I1PVpGkxwlNu9_THtSdTlGEFlX5xjoxV0WvkmnY%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5402458/89b7b923b7b64594bfabc723479a1045/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=ImlVw_YHIC6OHrT1IzKmzVK_ZEGElC3m0udgUt6Tc1w%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5402458/89b7b923b7b64594bfabc723479a1045/eyJ3Ijo2MjB9/1.jpg?token-hash=sYUy8Tdq7QI64A7Xz5c4oR3ciKU94Yat2vfVgMYmikk%3D&token-time=1767830400",
+              "width": 1920,
+              "height": 1080
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-05-05T16:35:48.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-70-best-5402458",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "5241635",
+          "type": "post",
+          "attributes": {
+            "title": "April 2016 patron supported",
+            "thumbnail": null,
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-04-30T23:59:00.000+00:00",
+            "url": "https://www.patreon.com/posts/april-2016-5241635",
+            "pledge_url": "https://www.patreon.com/checkout/dtns"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            }
+          }
+        },
+        {
+          "id": "5144985",
+          "type": "post",
+          "attributes": {
+            "title": "You made TekThing 67 happen... thank you!!!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5144985/a225e32421ea46fa9dc18fb142071440/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=uEL66wJoz0MRESieIJdMsNBloB_hmEoaz3AbPvpftVc%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5144985/a225e32421ea46fa9dc18fb142071440/eyJ3Ijo2MjB9/1.jpg?token-hash=Tn5YxgscUu89pqGj7BeP26tTD2vBdcnE8aTZ4kkJ9NY%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5144985/a225e32421ea46fa9dc18fb142071440/eyJ3Ijo2MjB9/1.jpg?token-hash=Tn5YxgscUu89pqGj7BeP26tTD2vBdcnE8aTZ4kkJ9NY%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5144985/a225e32421ea46fa9dc18fb142071440/eyJ3IjozNjB9/1.jpg?token-hash=2KeD75UiW7OGr37NtGrFCIDlSfZIb0_GNdFgVK6VcQA%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5144985/a225e32421ea46fa9dc18fb142071440/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=t60cqQqhFT1mg0NJEgOLlsfJZRDUragpE46rTc5b84c%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5144985/a225e32421ea46fa9dc18fb142071440/eyJ3IjozNjB9/1.jpg?token-hash=2KeD75UiW7OGr37NtGrFCIDlSfZIb0_GNdFgVK6VcQA%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5144985/a225e32421ea46fa9dc18fb142071440/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=uIxCdbhgBR70LMllHtYCDpL5Rpno3Fw5GC_2EiI7ODk%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5144985/a225e32421ea46fa9dc18fb142071440/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=on3BWUbdk0qw9vedrCBbFxziZQjBMtBQtuBO7vn-BfQ%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5144985/a225e32421ea46fa9dc18fb142071440/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=FZ7MRy_j0JmaGA8zFH9y6VzVaZqcXajaxZRavrJv0yA%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5144985/a225e32421ea46fa9dc18fb142071440/eyJ3Ijo2MjB9/1.jpg?token-hash=Tn5YxgscUu89pqGj7BeP26tTD2vBdcnE8aTZ4kkJ9NY%3D&token-time=1767830400",
+              "width": null,
+              "height": null
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-04-13T22:01:40.000+00:00",
+            "url": "https://www.patreon.com/posts/you-made-67-you-5144985",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "5097001",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 66: Amazon Tap & Dot Hands On, BitTorrent Sync Goes Native, USB Cables That Don't Suck!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5097001/5917760a73c642f1bf05eba888296538/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=nOd1pc90ib-4kTwWNsO81B5l289Tht964UrqZm2fQdw%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5097001/5917760a73c642f1bf05eba888296538/eyJ3Ijo2MjB9/1.jpg?token-hash=AXPN5sVNiTbM0mBJwq4VWCjPejcx-y239bJLUf_UZ-0%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5097001/5917760a73c642f1bf05eba888296538/eyJ3Ijo2MjB9/1.jpg?token-hash=AXPN5sVNiTbM0mBJwq4VWCjPejcx-y239bJLUf_UZ-0%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5097001/5917760a73c642f1bf05eba888296538/eyJ3IjozNjB9/1.jpg?token-hash=Xe5jrwRMdz9z68__5IzKqA2Lo9uYHP6p0WTxxFZOrEU%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5097001/5917760a73c642f1bf05eba888296538/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=AggB2bOIQfbJA8VQ0lv1RBwINmV6BE9XEpfL2b0erPU%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5097001/5917760a73c642f1bf05eba888296538/eyJ3IjozNjB9/1.jpg?token-hash=Xe5jrwRMdz9z68__5IzKqA2Lo9uYHP6p0WTxxFZOrEU%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5097001/5917760a73c642f1bf05eba888296538/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=A2BGDDEro0WAgyeg8XdkWfxRl6PK2hgFYle5zDq4cwM%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5097001/5917760a73c642f1bf05eba888296538/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=YCKsHW5aJlhdW2_lnhpvn4WjxPRhu9U_0wxQCYzqvbA%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5097001/5917760a73c642f1bf05eba888296538/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=tMms2XH5JU7SFqggI4uElgrDilQ-SzwxB64uHe__FBE%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/5097001/5917760a73c642f1bf05eba888296538/eyJ3Ijo2MjB9/1.jpg?token-hash=AXPN5sVNiTbM0mBJwq4VWCjPejcx-y239bJLUf_UZ-0%3D&token-time=1767830400",
+              "width": null,
+              "height": null
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-04-06T23:24:27.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-66-tap-5097001",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "4929474",
+          "type": "post",
+          "attributes": {
+            "title": "March 2016 Patreon supported",
+            "thumbnail": null,
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-03-31T06:59:00.000+00:00",
+            "url": "https://www.patreon.com/posts/march-2016-4929474",
+            "pledge_url": "https://www.patreon.com/checkout/dtns"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            }
+          }
+        },
+        {
+          "id": "4883361",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 64! Privacy Extensions and Routers and GPS, Oh My!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4883361/5166d0da0b4a4c3bba47a5801d34070c/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=aNpVkLzu9mXUNbYdNMglQErGmnuMIwufPtIIKFTxjWA%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4883361/5166d0da0b4a4c3bba47a5801d34070c/eyJ3Ijo2MjB9/1.jpg?token-hash=TS4Ly2QfU06WxkPBnw-tZqO-g8dndIjjEsvoEZ3tyk4%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4883361/5166d0da0b4a4c3bba47a5801d34070c/eyJ3Ijo2MjB9/1.jpg?token-hash=TS4Ly2QfU06WxkPBnw-tZqO-g8dndIjjEsvoEZ3tyk4%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4883361/5166d0da0b4a4c3bba47a5801d34070c/eyJ3IjozNjB9/1.jpg?token-hash=HilEkBZXC7qSR87HxX--ScpW2LsDZq_rv2V55MOdiRo%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4883361/5166d0da0b4a4c3bba47a5801d34070c/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=JHxWugyKFV1qR-PkOpLre_pdPXB0MJuY-XGB3UuiBpc%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4883361/5166d0da0b4a4c3bba47a5801d34070c/eyJ3IjozNjB9/1.jpg?token-hash=HilEkBZXC7qSR87HxX--ScpW2LsDZq_rv2V55MOdiRo%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4883361/5166d0da0b4a4c3bba47a5801d34070c/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=cbV98FOjVedZFy4vV-2HnJGFi-Wt--LRqmV40RN-0ls%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4883361/5166d0da0b4a4c3bba47a5801d34070c/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=4Tomejj_OktujVCpbPecBTgs51HO8j3_ERRbh5Thbwg%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4883361/5166d0da0b4a4c3bba47a5801d34070c/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=YZW2i6wLP6Kr1mNDvw-xMhkOdnG3igKFdEDY6OQom1Y%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4883361/5166d0da0b4a4c3bba47a5801d34070c/eyJ3Ijo2MjB9/1.jpg?token-hash=TS4Ly2QfU06WxkPBnw-tZqO-g8dndIjjEsvoEZ3tyk4%3D&token-time=1767830400",
+              "width": null,
+              "height": null
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-03-24T17:28:34.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-64-and-4883361",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "4760111",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 61: Raspberry Pi 3 Hands On, Android VPN, Moar!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4760111/8b1e48ef4cca409085540cc9d554094a/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=zu1EWikZgmlqN-Tf4AwXa3W49-1ByOuKx3QyXBpjREw%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4760111/8b1e48ef4cca409085540cc9d554094a/eyJ3Ijo2MjB9/1.jpg?token-hash=5GEbETBPwpDB0PrO9OXsXfwxb9EKQKsaVSR8XcPBBgM%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4760111/8b1e48ef4cca409085540cc9d554094a/eyJ3Ijo2MjB9/1.jpg?token-hash=5GEbETBPwpDB0PrO9OXsXfwxb9EKQKsaVSR8XcPBBgM%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4760111/8b1e48ef4cca409085540cc9d554094a/eyJ3IjozNjB9/1.jpg?token-hash=JshNztvjBtHZdBJi4FBxQFsVd1lu3AuvPsE0aCluCs8%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4760111/8b1e48ef4cca409085540cc9d554094a/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=LaC0CPll6kC2QmX8Um9IeL9LQGS7xcGB9d7Ps_GCj-c%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4760111/8b1e48ef4cca409085540cc9d554094a/eyJ3IjozNjB9/1.jpg?token-hash=JshNztvjBtHZdBJi4FBxQFsVd1lu3AuvPsE0aCluCs8%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4760111/8b1e48ef4cca409085540cc9d554094a/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=5mI9osZoTFZuU85r21bhnZUUKynug_LdaMEL_A_VjRQ%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4760111/8b1e48ef4cca409085540cc9d554094a/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=qCE50oia2oz2LLrWraJc5xdXaNwYaopbODWdM-Hz-ds%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4760111/8b1e48ef4cca409085540cc9d554094a/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=IU693NsUdOp-eC6uH_3E3SKDCdxH77GttY2rgI-wFb8%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4760111/8b1e48ef4cca409085540cc9d554094a/eyJ3Ijo2MjB9/1.jpg?token-hash=5GEbETBPwpDB0PrO9OXsXfwxb9EKQKsaVSR8XcPBBgM%3D&token-time=1767830400",
+              "width": null,
+              "height": null
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-03-03T01:35:26.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-61-pi-3-4760111",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "4686020",
+          "type": "post",
+          "attributes": {
+            "title": "February 2016 patron supported",
+            "thumbnail": null,
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-03-01T07:59:59.000+00:00",
+            "url": "https://www.patreon.com/posts/february-2016-4686020",
+            "pledge_url": "https://www.patreon.com/checkout/dtns"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            }
+          }
+        },
+        {
+          "id": "4329098",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 57 Is Go!!! Thank you for making it happen!",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4329098/d95482d356b94c22b7ababcbfb6b887c/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=NZiymvaIV86DDDOrpUNNA4LOSRRAHojUxaybHp3izsU%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4329098/d95482d356b94c22b7ababcbfb6b887c/eyJ3Ijo2MjB9/1.jpg?token-hash=rUtqb0Y5ddINXl22rH91v4fhadmL1egWFotvgB__1PA%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4329098/d95482d356b94c22b7ababcbfb6b887c/eyJ3Ijo2MjB9/1.jpg?token-hash=rUtqb0Y5ddINXl22rH91v4fhadmL1egWFotvgB__1PA%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4329098/d95482d356b94c22b7ababcbfb6b887c/eyJ3IjozNjB9/1.jpg?token-hash=KPClypwDl46JMmgWL95NMj7PtUkfRnGnIOh9QRtm_ho%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4329098/d95482d356b94c22b7ababcbfb6b887c/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=tsqHwNu2jZjzto0pciZQseDnRQdcVLmq9OD1Vd5XlfE%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4329098/d95482d356b94c22b7ababcbfb6b887c/eyJ3IjozNjB9/1.jpg?token-hash=KPClypwDl46JMmgWL95NMj7PtUkfRnGnIOh9QRtm_ho%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4329098/d95482d356b94c22b7ababcbfb6b887c/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=GZdxTMHXaWvSO7JI4mXPlO_Ot8rMhUrrXSVicQW6n28%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4329098/d95482d356b94c22b7ababcbfb6b887c/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=AViGe2XTGLBDgp4_FM_HEeliJzgZ9TI26Ueu9QzsXBw%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4329098/d95482d356b94c22b7ababcbfb6b887c/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=xkuCWXZX-KscvGM7lxbuq1Xy6y2d26dHgjpBauVWDvI%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4329098/d95482d356b94c22b7ababcbfb6b887c/eyJ3Ijo2MjB9/1.jpg?token-hash=rUtqb0Y5ddINXl22rH91v4fhadmL1egWFotvgB__1PA%3D&token-time=1767830400",
+              "width": null,
+              "height": null
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-02-04T19:55:25.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-57-is-4329098",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "4249402",
+          "type": "post",
+          "attributes": {
+            "title": "January 2016 patron supported",
+            "thumbnail": null,
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-01-31T00:00:00.000+00:00",
+            "url": "https://www.patreon.com/posts/january-2016-4249402",
+            "pledge_url": "https://www.patreon.com/checkout/dtns"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            }
+          }
+        },
+        {
+          "id": "4134366",
+          "type": "post",
+          "attributes": {
+            "title": "TekThing 53: CES 2016: Razer Blade Stealth, ELAC Uni-Fi, Privoro Privacy, 4k OLED, Drone Madness, Ad",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4134366/5f88dfeb30c24bf2a790fd24e3a4c631/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=jLgbTwNGYvcAvcIZmX6bhqp48qZvpS-svdRDaOV-ekI%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4134366/5f88dfeb30c24bf2a790fd24e3a4c631/eyJ3Ijo2MjB9/1.jpg?token-hash=4qM90I75WuwxRZ1jInvDTxEXj1l-9AR_pzOxdk1WhvQ%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4134366/5f88dfeb30c24bf2a790fd24e3a4c631/eyJ3Ijo2MjB9/1.jpg?token-hash=4qM90I75WuwxRZ1jInvDTxEXj1l-9AR_pzOxdk1WhvQ%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4134366/5f88dfeb30c24bf2a790fd24e3a4c631/eyJ3IjozNjB9/1.jpg?token-hash=qDASsuT9KmU0uecgA9BuXyG3zlGmHux6tfFzkDbzT8Y%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4134366/5f88dfeb30c24bf2a790fd24e3a4c631/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=lEXJw9Sy6xR5kWolo69Qy9w_OIxtnhj_YViBkznaR1s%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4134366/5f88dfeb30c24bf2a790fd24e3a4c631/eyJ3IjozNjB9/1.jpg?token-hash=qDASsuT9KmU0uecgA9BuXyG3zlGmHux6tfFzkDbzT8Y%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4134366/5f88dfeb30c24bf2a790fd24e3a4c631/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=yDCfIa8K2tzAVOS6B2T-ae1p4wW4kOxFtjXuTkkpb4U%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4134366/5f88dfeb30c24bf2a790fd24e3a4c631/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=UUqq8XFXMdSPP2OPyCbc1HOJD1Vto-r4t54tsBfBqMo%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4134366/5f88dfeb30c24bf2a790fd24e3a4c631/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=FpJeRv4x0jhry1P_KWGqLcJS9Zhrnnos58SPHK7Vc4c%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/4134366/5f88dfeb30c24bf2a790fd24e3a4c631/eyJ3Ijo2MjB9/1.jpg?token-hash=4qM90I75WuwxRZ1jInvDTxEXj1l-9AR_pzOxdk1WhvQ%3D&token-time=1767830400",
+              "width": null,
+              "height": null
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2016-01-11T07:11:14.000+00:00",
+            "url": "https://www.patreon.com/posts/tekthing-53-ces-4134366",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        },
+        {
+          "id": "3969480",
+          "type": "post",
+          "attributes": {
+            "title": "December 2015 patron supported",
+            "thumbnail": null,
+            "is_automated_monthly_charge": false,
+            "published_at": "2015-12-31T00:00:00.000+00:00",
+            "url": "https://www.patreon.com/posts/december-2015-3969480",
+            "pledge_url": "https://www.patreon.com/checkout/dtns"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "72533",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/72533"
+              }
+            }
+          }
+        },
+        {
+          "id": "3867171",
+          "type": "post",
+          "attributes": {
+            "title": "17 Holiday Travel Apps & Hacks, Raspberry Pi Invasion, Router Updates, Fix WiFi Fast, Add HDMI Ports",
+            "thumbnail": {
+              "original": "https://c10.patreonusercontent.com/4/patreon-media/p/post/3867171/5b677496629546098570940e6fa0432f/eyJwIjoxfQ%3D%3D/1.jpg?token-hash=-k3EZZV7Ub6BaNfR2DjXfuRxxtyRL_AEZtrmaVQMryI%3D&token-time=1767830400",
+              "default": "https://c10.patreonusercontent.com/4/patreon-media/p/post/3867171/5b677496629546098570940e6fa0432f/eyJ3Ijo2MjB9/1.jpg?token-hash=-tw_k4DgV8AxMTOOf1ubply9FHvwhUjDS3XIzGGxm5s%3D&token-time=1767830400",
+              "default_blurred": "https://c10.patreonusercontent.com/4/patreon-media/p/post/3867171/5b677496629546098570940e6fa0432f/eyJ3Ijo2MjB9/1.jpg?token-hash=-tw_k4DgV8AxMTOOf1ubply9FHvwhUjDS3XIzGGxm5s%3D&token-time=1767830400",
+              "default_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/3867171/5b677496629546098570940e6fa0432f/eyJ3IjozNjB9/1.jpg?token-hash=LzvwBTwgjY1QCFoScyl4P-M9Khe5cR3Fl5bf1kSpb44%3D&token-time=1767830400",
+              "default_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/3867171/5b677496629546098570940e6fa0432f/eyJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=UcICXlNtcVDqojMKrHEJXuNUv6SyKQI0aomBb0Nx8UE%3D&token-time=1767830400",
+              "default_blurred_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/3867171/5b677496629546098570940e6fa0432f/eyJ3IjozNjB9/1.jpg?token-hash=LzvwBTwgjY1QCFoScyl4P-M9Khe5cR3Fl5bf1kSpb44%3D&token-time=1767830400",
+              "thumbnail": "https://c10.patreonusercontent.com/4/patreon-media/p/post/3867171/5b677496629546098570940e6fa0432f/eyJoIjozNjAsInciOjM2MH0%3D/1.jpg?token-hash=6H1sMfcsBV2CSbUPXyF1mwYMcMTM491g4HVN9-LLUMo%3D&token-time=1767830400",
+              "thumbnail_large": "https://c10.patreonusercontent.com/4/patreon-media/p/post/3867171/5b677496629546098570940e6fa0432f/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/1.jpg?token-hash=JsrP-WjnJwFrISUxn6YW6nk8-n1xVzZjGmtVYywIFL4%3D&token-time=1767830400",
+              "thumbnail_small": "https://c10.patreonusercontent.com/4/patreon-media/p/post/3867171/5b677496629546098570940e6fa0432f/eyJoIjoxMDAsInciOjEwMH0%3D/1.jpg?token-hash=IrzkcivjrWzFjJSW0VHrowtu4YGdUorYzSAHPyAbokE%3D&token-time=1767830400",
+              "url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/3867171/5b677496629546098570940e6fa0432f/eyJ3Ijo2MjB9/1.jpg?token-hash=-tw_k4DgV8AxMTOOf1ubply9FHvwhUjDS3XIzGGxm5s%3D&token-time=1767830400",
+              "width": null,
+              "height": null
+            },
+            "is_automated_monthly_charge": false,
+            "published_at": "2015-12-03T23:10:14.000+00:00",
+            "url": "https://www.patreon.com/posts/17-holiday-apps-3867171",
+            "pledge_url": "https://www.patreon.com/checkout/TekThing"
+          },
+          "relationships": {
+            "campaign": {
+              "data": {
+                "id": "130448",
+                "type": "campaign"
+              },
+              "links": {
+                "related": "https://www.patreon.com/api/campaigns/130448"
+              }
+            }
+          }
+        }
+      ],
+      "meta": {
+        "years": [
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "count": 43
+      }
+    }
+  ]
+}
